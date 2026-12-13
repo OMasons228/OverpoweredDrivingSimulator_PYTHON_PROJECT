@@ -13,7 +13,8 @@
 4) Развлечение аудитории 
 
 
-<img width="4200" height="3000" alt="image" src="https://github.com/user-attachments/assets/bf65bb83-12c8-40f1-8dc1-8fbea0433e4b" />
+<img width="4200" height="3000" alt="image" src="https://github.com/user-attachments/assets/6b33a183-cea7-4a1c-9f7b-7575c328069f" />
+
 
 
 
