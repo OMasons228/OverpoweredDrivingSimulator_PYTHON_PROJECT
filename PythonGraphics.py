@@ -49,7 +49,7 @@ df3 = df[df["chart_id"] == 3]
 labels3 = df3["category"].values
 sizes3 = df3["value_1"].values
 ax3.pie(sizes3, labels=labels3, colors=["red", "blue"], autopct="%1.1f%%", startangle=140)
-ax3.set_title("3) Сравнение тестов машин в игре/жизни", fontsize=11, fontweight="bold", pad=12)
+ax3.set_title("3) Сравнение рисков +затрат теста машин в игре/жизни", fontsize=11, fontweight="bold", pad=12)
 
 
 
