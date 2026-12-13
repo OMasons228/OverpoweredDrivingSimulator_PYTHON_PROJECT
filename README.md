@@ -12,7 +12,9 @@
 3) Возможная симуляция своих машин на примере 2д игры (для военного характера) и почему это лучше чем преждевременные испытания на реальных событиях
 4) Развлечение аудитории 
 
-<img width="1411" height="1011" alt="image" src="https://github.com/user-attachments/assets/5b2fb0bc-f552-41c1-afbf-91ab35a39714" />
+
+<img width="4200" height="3000" alt="image" src="https://github.com/user-attachments/assets/bf65bb83-12c8-40f1-8dc1-8fbea0433e4b" />
+
 
 
 ## Выводы по графику:
